@@ -5,11 +5,11 @@ root: intro.md
 parts:
   - caption: Nutzung   # Das wird Part 1 (Teile werden nicht nummeriert)
     numbered: true
-  #   chapters:
-  #   - file: nutzung.md
-  #     sections:
-  #     - file: live_code.ipynb
-  #     - file: parsons_problems_einfuehrung.ipynb
+    chapters:
+     - file: nutzung.md
+       sections:
+       - file: live_code.ipynb
+       - file: parsons_problems_einfuehrung.ipynb
   
   # - caption: Objektorienterte Programmierung (OOP)
   #   numbered: true
@@ -33,8 +33,8 @@ parts:
     # - file: oop/t09_sequenzdiagramme.md
     #   title: Sequenzdiagramme
   
-  - caption: Datenbanken
-    numbered: true
+  #- caption: Datenbanken
+  #  numbered: true
     #chapters:
     # - file: db/t10_einstieg_db.md
     #   title: Einstieg Datenbanken
@@ -45,8 +45,8 @@ parts:
     # - file: db/t13_normalisierung.md
     #   title: Normalisierung
 
-  - caption: Datenstrukturen  # Das wird Part 2
-    numbered: true
+#  - caption: Datenstrukturen  # Das wird Part 2
+#    numbered: true
     # chapters:
     # - file: datenstrukturen/datenstrukturen_allgemein.ipynb
     # - file: datenstrukturen/listen_einfuehrung.ipynb
@@ -70,8 +70,8 @@ parts:
     #   - file: datenstrukturen/suchbaeume.ipynb
     # - file: datenstrukturen/klausurvorbereitung_mit_loesungen.ipynb
 
-  - caption: Künstliche Intelligenz
-    numbered: true
+#  - caption: Künstliche Intelligenz
+#    numbered: true
     # chapters:
     # - file: ki/ki_allgemein.ipynb
     # - file: ki/knearestneighbor.ipynb

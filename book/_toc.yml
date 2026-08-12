@@ -14,75 +14,75 @@ parts:
   - caption: Objektorienterte Programmierung (OOP)
     numbered: true
     chapters:
-    - file: oop/t01_einstieg.md #Test mmit PDF
-      title: Einführung in OOP
-    - file: oop/t02_kapselung.md
-      title: Datenkapselung
-    - file: oop/t03_vererbung.md
-      title: Vererbung
-    - file: oop/t04_abstrakteKlassen.md
-      title: Abstrakte Klassen
-    - file: oop/t05_interfaces.md
-      title: Interfaces
-    - file: oop/t06_klassenvariablen.md
-      title: Klassenvariablen
-    - file: oop/t07_assoziationen.md
-      title: Assoziationen
-    - file: oop/t08_3SA.md
-      title: 3SA - Drei-Schichten-Architektur
-    - file: oop/t09_sequenzdiagramme.md
-      title: Sequenzdiagramme
+    # - file: oop/t01_einstieg.md #Test mmit PDF
+    #   title: Einführung in OOP
+    # - file: oop/t02_kapselung.md
+    #   title: Datenkapselung
+    # - file: oop/t03_vererbung.md
+    #   title: Vererbung
+    # - file: oop/t04_abstrakteKlassen.md
+    #   title: Abstrakte Klassen
+    # - file: oop/t05_interfaces.md
+    #   title: Interfaces
+    # - file: oop/t06_klassenvariablen.md
+    #   title: Klassenvariablen
+    # - file: oop/t07_assoziationen.md
+    #   title: Assoziationen
+    # - file: oop/t08_3SA.md
+    #   title: 3SA - Drei-Schichten-Architektur
+    # - file: oop/t09_sequenzdiagramme.md
+    #   title: Sequenzdiagramme
   
   - caption: Datenbanken
     numbered: true
     chapters:
-    - file: db/t10_einstieg_db.md
-      title: Einstieg Datenbanken
-    - file: db/t11_erm.md
-      title: Entity-Relationship-Modell (ERM)
-    - file: db/t12_erm_rm.md
-      title: Vom ERM ins Relationale Modell (RM)
-    - file: db/t13_normalisierung.md
-      title: Normalisierung
+    # - file: db/t10_einstieg_db.md
+    #   title: Einstieg Datenbanken
+    # - file: db/t11_erm.md
+    #   title: Entity-Relationship-Modell (ERM)
+    # - file: db/t12_erm_rm.md
+    #   title: Vom ERM ins Relationale Modell (RM)
+    # - file: db/t13_normalisierung.md
+    #   title: Normalisierung
 
   - caption: Datenstrukturen  # Das wird Part 2
     numbered: true
-    chapters:
-    - file: datenstrukturen/datenstrukturen_allgemein.ipynb
-    - file: datenstrukturen/listen_einfuehrung.ipynb
-      title: Listen
-      sections:
-      - file: datenstrukturen/verkettete_listen.ipynb
-      - file: datenstrukturen/verkettete_liste_operationen1.ipynb
-      - file: datenstrukturen/verkettete_liste_operationen2.ipynb
-      - file: datenstrukturen/verkettete_liste_operationen_loesungen.ipynb
-    - file: datenstrukturen/stapel_und_warteschlangen_intro.md
-      title: Stapel und Warteschlangen
-      sections:
-      - file: datenstrukturen/stack.ipynb
-      - file: datenstrukturen/stack-aufgaben.ipynb
-      - file: datenstrukturen/warteschlangen.ipynb
-    - file: datenstrukturen/assoziative_arrays.ipynb
-    - file: datenstrukturen/baeume.ipynb
-      title: Bäume
-      sections:
-      - file: datenstrukturen/binaerbaeume.ipynb
-      - file: datenstrukturen/suchbaeume.ipynb
-    - file: datenstrukturen/klausurvorbereitung_mit_loesungen.ipynb
+    # chapters:
+    # - file: datenstrukturen/datenstrukturen_allgemein.ipynb
+    # - file: datenstrukturen/listen_einfuehrung.ipynb
+    #   title: Listen
+    #   sections:
+    #   - file: datenstrukturen/verkettete_listen.ipynb
+    #   - file: datenstrukturen/verkettete_liste_operationen1.ipynb
+    #   - file: datenstrukturen/verkettete_liste_operationen2.ipynb
+    #   - file: datenstrukturen/verkettete_liste_operationen_loesungen.ipynb
+    # - file: datenstrukturen/stapel_und_warteschlangen_intro.md
+    #   title: Stapel und Warteschlangen
+    #   sections:
+    #   - file: datenstrukturen/stack.ipynb
+    #   - file: datenstrukturen/stack-aufgaben.ipynb
+    #   - file: datenstrukturen/warteschlangen.ipynb
+    # - file: datenstrukturen/assoziative_arrays.ipynb
+    # - file: datenstrukturen/baeume.ipynb
+    #   title: Bäume
+    #   sections:
+    #   - file: datenstrukturen/binaerbaeume.ipynb
+    #   - file: datenstrukturen/suchbaeume.ipynb
+    # - file: datenstrukturen/klausurvorbereitung_mit_loesungen.ipynb
 
   - caption: Künstliche Intelligenz
     numbered: true
-    chapters:
-    - file: ki/ki_allgemein.ipynb
-    - file: ki/knearestneighbor.ipynb
-      sections:
-      - file: ki/knearestneighbor221.ipynb
-      - file: ki/knearestneighbor2.ipynb
-      - file: ki/knearestneighbor222.ipynb
-    - file: ki/kmeansclustering.ipynb
-      sections:
-      - file: ki/kmeansclustering2_aufgabe.ipynb
-      - file: ki/kmeansclustering2_loesung.ipynb
-    - file: ki/entscheidungsbaumlernen.ipynb
-    - file: ki/minimax.ipynb
-    - file: ki/neuronalenetze.ipynb
+    # chapters:
+    # - file: ki/ki_allgemein.ipynb
+    # - file: ki/knearestneighbor.ipynb
+    #   sections:
+    #   - file: ki/knearestneighbor221.ipynb
+    #   - file: ki/knearestneighbor2.ipynb
+    #   - file: ki/knearestneighbor222.ipynb
+    # - file: ki/kmeansclustering.ipynb
+    #   sections:
+    #   - file: ki/kmeansclustering2_aufgabe.ipynb
+    #   - file: ki/kmeansclustering2_loesung.ipynb
+    # - file: ki/entscheidungsbaumlernen.ipynb
+    # - file: ki/minimax.ipynb
+    # - file: ki/neuronalenetze.ipynb

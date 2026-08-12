@@ -3,7 +3,7 @@
 *Skript für die Jahrgangsstufe 1 und 2 des Profilfachs Informationstechnik am Technischen Gymnasium (BW)*  
 
 **Michael Brenner**<br>
-**Schuljahr 2025/2026**<br>
+**Schuljahr 2026/2027**<br>
 ***Überarbeitet von Manuel Jilg***
 
 ```{raw} html

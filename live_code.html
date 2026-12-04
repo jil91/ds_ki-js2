@@ -71,7 +71,7 @@ const thebe_selector_output = ".output, .cell_output"
 </script>
     <script src="https://unpkg.com/@popperjs/core@2"></script>
     <script src="https://unpkg.com/tippy.js@6"></script>
-    <script defer="defer" src="_static/tippy/live_code.4615aa72-0deb-425b-9822-0e4a3d25eeb7.js"></script>
+    <script defer="defer" src="_static/tippy/live_code.fbb33658-a086-463c-adb4-60032163e2c4.js"></script>
     <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
     <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'live_code';</script>
@@ -411,15 +411,15 @@ document.write(`
 <h2><span class="section-number">1.3.1. </span>Live Coding: Erster Versuch<a class="headerlink" href="#live-coding-erster-versuch" title="Link to this heading">#</a></h2>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Aufgabe 1: Führe den Code aus (🚀 ⟶ Live Code ⟶ &quot;run&quot;-Button unterhalb dieser Zelle). </span>
-<span class="c1"># Aufgabe 2: Ändere den Code so, dass bei der Ausführung&quot;Hallo Welt&quot; ausgegeben wird.</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Aufgabe 1: Führe den Code aus (🚀 ⟶ Live Code ⟶ "run"-Button unterhalb dieser Zelle). </span>
+<span class="c1"># Aufgabe 2: Ändere den Code so, dass bei der Ausführung"Hallo Welt" ausgegeben wird.</span>
 
-<span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">&quot;Max Mustermann&quot;</span>   <span class="c1"># Ersetze durch deinen Namen</span>
+<span class="n">name</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"Max Mustermann"</span>   <span class="c1"># Ersetze durch deinen Namen</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Gleich wirst du persönlich begrüßt:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Gleich wirst du persönlich begrüßt:"</span><span class="p">)</span>
 <span class="c1"># Aufgabe: Erweitere den Code so, dass die Person begrüßt wird,</span>
 <span class="c1"># deren Name in der Variable `name` gespeichert ist.</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Hallo&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Hallo"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -444,14 +444,14 @@ Hallo
 
 
 <span class="c1"># Mit den folgenden Tests kannst du überprüfen, ob deine Funktion richtig funktioniert</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Beginne Tests...&quot;</span><span class="p">)</span>
-<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;Test 1 fehlgeschlagen&quot;</span>
-<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;Test 2 fehlgeschlagen&quot;</span>
-<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;Test 3 fehlgeschlagen&quot;</span>
-<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">&quot;Test 4 fehlgeschlagen&quot;</span>
-<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;Test 5 fehlgeschlagen&quot;</span>
-<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span><span class="p">,</span> <span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="mi">5</span><span class="p">)</span> <span class="o">==</span> <span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="s2">&quot;Test 6 fehlgeschlagen&quot;</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Super! Alle Tests bestanden.&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Beginne Tests..."</span><span class="p">)</span>
+<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"Test 1 fehlgeschlagen"</span>
+<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"Test 2 fehlgeschlagen"</span>
+<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"Test 3 fehlgeschlagen"</span>
+<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"Test 4 fehlgeschlagen"</span>
+<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">2</span><span class="p">,</span> <span class="s2">"Test 5 fehlgeschlagen"</span>
+<span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="o">-</span><span class="mi">3</span><span class="p">,</span> <span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="o">-</span><span class="mi">5</span><span class="p">)</span> <span class="o">==</span> <span class="o">-</span><span class="mi">2</span><span class="p">,</span> <span class="s2">"Test 6 fehlgeschlagen"</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Super! Alle Tests bestanden."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -463,10 +463,10 @@ Hallo
 <span class="ne">AssertionError</span><span class="g g-Whitespace">                            </span>Traceback (most recent call last)
 <span class="n">Cell</span> <span class="n">In</span><span class="p">[</span><span class="mi">6</span><span class="p">],</span> <span class="n">line</span> <span class="mi">10</span>
 <span class="g g-Whitespace">      </span><span class="mi">8</span> <span class="c1"># Mit den folgenden Tests kannst du überprüfen, ob deine Funktion richtig funktioniert</span>
-<span class="g g-Whitespace">      </span><span class="mi">9</span> <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Beginne Tests...&quot;</span><span class="p">)</span>
-<span class="ne">---&gt; </span><span class="mi">10</span> <span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;Test 1 fehlgeschlagen&quot;</span>
-<span class="g g-Whitespace">     </span><span class="mi">11</span> <span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;Test 2 fehlgeschlagen&quot;</span>
-<span class="g g-Whitespace">     </span><span class="mi">12</span> <span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">&quot;Test 3 fehlgeschlagen&quot;</span>
+<span class="g g-Whitespace">      </span><span class="mi">9</span> <span class="nb">print</span><span class="p">(</span><span class="s2">"Beginne Tests..."</span><span class="p">)</span>
+<span class="ne">---&gt; </span><span class="mi">10</span> <span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"Test 1 fehlgeschlagen"</span>
+<span class="g g-Whitespace">     </span><span class="mi">11</span> <span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"Test 2 fehlgeschlagen"</span>
+<span class="g g-Whitespace">     </span><span class="mi">12</span> <span class="k">assert</span> <span class="n">finde_maximum</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">,</span> <span class="s2">"Test 3 fehlgeschlagen"</span>
 
 <span class="ne">AssertionError</span>: Test 1 fehlgeschlagen
 </pre></div>
@@ -491,28 +491,28 @@ Hallo
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Mitarbeiter</span><span class="p">:</span>
     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">vorname</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">nachname</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">gehalt</span><span class="p">:</span> <span class="nb">float</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Konstruktor für Mitarbeiter-Objekte&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Konstruktor für Mitarbeiter-Objekte"""</span>
         <span class="c1"># TODO: Speichere die übergebenen Werte in den Attributen</span>
         <span class="c1"># Tipp: Verwende die `self`-Variable, um auf das Objekt zuzugreifen</span>
 
     <span class="k">def</span><span class="w"> </span><span class="fm">__str__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Gibt eine lesbare Repräsentation des Mitarbeiters zurück&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Gibt eine lesbare Repräsentation des Mitarbeiters zurück"""</span>
         <span class="c1"># TODO: Ersetze den Platzhalter durch eine passende Repräsentation des Mitarbeiters</span>
 
-        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;hier etwas sinnvolles einsetzen&quot;</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"hier etwas sinnvolles einsetzen"</span>
     
     <span class="k">def</span><span class="w"> </span><span class="nf">gehalt_erhoehen</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">betrag</span><span class="p">:</span> <span class="nb">float</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Erhöht das Gehalt des Mitarbeiters um den angegebenen Betrag&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Erhöht das Gehalt des Mitarbeiters um den angegebenen Betrag"""</span>
         <span class="c1"># TODO: Implementiere die Funktion </span>
          
            
 <span class="c1"># Beispiele für Mitarbeiter</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Beispiele für Mitarbeiter:&quot;</span><span class="p">)</span>
-<span class="nb">max</span> <span class="o">=</span> <span class="n">Mitarbeiter</span><span class="p">(</span><span class="s2">&quot;Max&quot;</span><span class="p">,</span> <span class="s2">&quot;Mustermann&quot;</span><span class="p">,</span> <span class="mi">3000</span><span class="p">)</span>
-<span class="n">anna</span> <span class="o">=</span> <span class="n">Mitarbeiter</span><span class="p">(</span><span class="s2">&quot;Anna&quot;</span><span class="p">,</span> <span class="s2">&quot;Musterfrau&quot;</span><span class="p">,</span> <span class="mi">4000</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Beispiele für Mitarbeiter:"</span><span class="p">)</span>
+<span class="nb">max</span> <span class="o">=</span> <span class="n">Mitarbeiter</span><span class="p">(</span><span class="s2">"Max"</span><span class="p">,</span> <span class="s2">"Mustermann"</span><span class="p">,</span> <span class="mi">3000</span><span class="p">)</span>
+<span class="n">anna</span> <span class="o">=</span> <span class="n">Mitarbeiter</span><span class="p">(</span><span class="s2">"Anna"</span><span class="p">,</span> <span class="s2">"Musterfrau"</span><span class="p">,</span> <span class="mi">4000</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="nb">max</span><span class="p">)</span>  <span class="c1"># Erwartete Ausgabe: Max Mustermann (Gehalt: 3000 €)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">anna</span><span class="p">)</span>  <span class="c1"># Erwartete Ausgabe: Anna Musterfrau (Gehalt: 4000 €)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Anna bekommt eine Gehaltserhöhung um 500 €&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Anna bekommt eine Gehaltserhöhung um 500 €"</span><span class="p">)</span>
 <span class="n">anna</span><span class="o">.</span><span class="n">gehalt_erhoehen</span><span class="p">(</span><span class="mi">500</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">anna</span><span class="p">)</span>  <span class="c1"># Erwartete Ausgabe: Anna Musterfrau (Gehalt: 4500 €)</span>
 </pre></div>
@@ -538,26 +538,26 @@ Anna Musterfrau (Gehalt: 4500 €)
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span><span class="w"> </span><span class="nc">Mitarbeiter</span><span class="p">:</span>
     <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">vorname</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">nachname</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">gehalt</span><span class="p">:</span> <span class="nb">float</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Konstruktor für Mitarbeiter-Objekte&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Konstruktor für Mitarbeiter-Objekte"""</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">vorname</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">vorname</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">nachname</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="n">nachname</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">gehalt</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="n">gehalt</span>
 
     <span class="k">def</span><span class="w"> </span><span class="fm">__str__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Gibt eine lesbare Repräsentation des Mitarbeiters zurück&quot;&quot;&quot;</span>
-        <span class="k">return</span> <span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">vorname</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">nachname</span><span class="si">}</span><span class="s2"> (Gehalt: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">gehalt</span><span class="si">}</span><span class="s2"> €)&quot;</span>
+<span class="w">        </span><span class="sd">"""Gibt eine lesbare Repräsentation des Mitarbeiters zurück"""</span>
+        <span class="k">return</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">vorname</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">nachname</span><span class="si">}</span><span class="s2"> (Gehalt: </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">gehalt</span><span class="si">}</span><span class="s2"> €)"</span>
     
     <span class="k">def</span><span class="w"> </span><span class="nf">gehalt_erhoehen</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">betrag</span><span class="p">:</span> <span class="nb">float</span><span class="p">):</span>
-<span class="w">        </span><span class="sd">&quot;&quot;&quot;Erhöht das Gehalt des Mitarbeiters um den angegebenen Betrag&quot;&quot;&quot;</span>
+<span class="w">        </span><span class="sd">"""Erhöht das Gehalt des Mitarbeiters um den angegebenen Betrag"""</span>
         <span class="bp">self</span><span class="o">.</span><span class="n">gehalt</span> <span class="o">+=</span> <span class="n">betrag</span>
     
 <span class="c1"># Beispiele für Mitarbeiter</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Beispiele für Mitarbeiter:&quot;</span><span class="p">)</span>
-<span class="nb">max</span> <span class="o">=</span> <span class="n">Mitarbeiter</span><span class="p">(</span><span class="s2">&quot;Max&quot;</span><span class="p">,</span> <span class="s2">&quot;Mustermann&quot;</span><span class="p">,</span> <span class="mi">3000</span><span class="p">)</span>
-<span class="n">anna</span> <span class="o">=</span> <span class="n">Mitarbeiter</span><span class="p">(</span><span class="s2">&quot;Anna&quot;</span><span class="p">,</span> <span class="s2">&quot;Musterfrau&quot;</span><span class="p">,</span> <span class="mi">4000</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Beispiele für Mitarbeiter:"</span><span class="p">)</span>
+<span class="nb">max</span> <span class="o">=</span> <span class="n">Mitarbeiter</span><span class="p">(</span><span class="s2">"Max"</span><span class="p">,</span> <span class="s2">"Mustermann"</span><span class="p">,</span> <span class="mi">3000</span><span class="p">)</span>
+<span class="n">anna</span> <span class="o">=</span> <span class="n">Mitarbeiter</span><span class="p">(</span><span class="s2">"Anna"</span><span class="p">,</span> <span class="s2">"Musterfrau"</span><span class="p">,</span> <span class="mi">4000</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="nb">max</span><span class="p">)</span>  <span class="c1"># Erwartete Ausgabe: Max Mustermann (Gehalt: 3000 €)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">anna</span><span class="p">)</span>  <span class="c1"># Erwartete Ausgabe: Anna Musterfrau (Gehalt: 4000 €)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Anna bekommt eine Gehaltserhöhung um 500 €&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Anna bekommt eine Gehaltserhöhung um 500 €"</span><span class="p">)</span>
 <span class="n">anna</span><span class="o">.</span><span class="n">gehalt_erhoehen</span><span class="p">(</span><span class="mi">500</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">anna</span><span class="p">)</span>  <span class="c1"># Erwartete Ausgabe: Anna Musterfrau (Gehalt: 4500 €)</span>
 </pre></div>
